@@ -1,0 +1,11 @@
+fastapi==0.115.12
+fastapi-cli==0.0.7
+pydantic==2.11.4
+pydantic-settings==2.13.1
+pydantic_core==2.33.2
+PyJWT==2.12.1
+typing_extensions==4.13.
+psycopg==3.3.3
+SQLAlchemy==2.0.48
+requests==2.33.1
+alembic==1.18.4
